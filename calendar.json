@@ -1,27 +1,5 @@
 [
   {
-    "title": "Financial Forecast Committee Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3972",
-    "pubDate": "2026-11-06T12:29:25-05:00",
-    "eventDate": "November 30, 2026",
-    "eventTime": "06:30 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-11-30T00:00:00+00:00",
-    "agendaDocId": 2996
-  },
-  {
-    "title": "Parking & Traffic Commission Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3540",
-    "pubDate": "2026-11-24T15:01:57-05:00",
-    "eventDate": "December 1, 2026",
-    "eventTime": "08:30 AM",
-    "location": "175 Cabot Street (Temp. City Hall)<br>1st Floor Conference RoomBeverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-01T00:00:00+00:00",
-    "agendaDocId": 3018
-  },
-  {
     "title": "South Essex Sewerage District Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4022",
     "pubDate": "2026-11-25T14:34:20-05:00",
@@ -44,6 +22,17 @@
     "agendaDocId": 3021
   },
   {
+    "title": "Waste Reduction Committee Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4025",
+    "pubDate": "2026-12-01T08:38:57-05:00",
+    "eventDate": "December 3, 2026",
+    "eventTime": "06:30 PM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-03T00:00:00+00:00",
+    "agendaDocId": 3022
+  },
+  {
     "title": "Parks and Recreation Commission Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4021",
     "pubDate": "2026-11-24T12:11:55-05:00",
@@ -55,9 +44,9 @@
     "agendaDocId": 3017
   },
   {
-    "title": "Design Review Board Meeting",
+    "title": "Design Review Board Meeting - This meeting has been CANCELED",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3489",
-    "pubDate": "2026-11-05T08:56:18-05:00",
+    "pubDate": "2026-12-01T10:55:37-05:00",
     "eventDate": "December 3, 2026",
     "eventTime": "06:30 PM",
     "location": "Temporary City Hall - First Floor Large Conference<br>175 Cabot StreetBeverly, MA 01915",
@@ -130,5 +119,16 @@
     "board": "Other",
     "sortDate": "2026-12-10T00:00:00+00:00",
     "agendaDocId": 2998
+  },
+  {
+    "title": "Planning Board Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3634",
+    "pubDate": "2026-11-05T08:55:42-05:00",
+    "eventDate": "December 15, 2026",
+    "eventTime": "07:00 PM",
+    "location": "Beverly Middle School Library<br>502 Cabot StreetBeverly, MA 01915",
+    "board": "Planning Board",
+    "sortDate": "2026-12-15T00:00:00+00:00",
+    "agendaDocId": null
   }
 ]
