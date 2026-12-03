@@ -9,6 +9,24 @@
     "minutes": null
   },
   {
+    "title": "Council on Aging Board of Directors Meeting",
+    "board": "Beverly Golf & Tennis Club Commission",
+    "date": "2026-12-08",
+    "posted": "2026-12-02T15:12:00-05:00",
+    "docId": 3027,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3027",
+    "minutes": null
+  },
+  {
+    "title": "Beverly Golf and Tennis Commission Meeting",
+    "board": "Beverly Golf & Tennis Club Commission",
+    "date": "2026-12-08",
+    "posted": "2026-12-02T15:11:00-05:00",
+    "docId": 3026,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3026",
+    "minutes": null
+  },
+  {
     "title": "Legal Affairs / Committee of the Whole Meeting",
     "board": "City Council",
     "date": "2026-12-07",
@@ -1635,6 +1653,15 @@
     "posted": "2026-06-29T15:32:00-04:00",
     "docId": 2828,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_07022026-2828",
+    "minutes": null
+  },
+  {
+    "title": "Waste Reduction Committee Meeting",
+    "board": "Beverly Waste Reduction Committee",
+    "date": "2026-07-02",
+    "posted": "2026-06-29T11:55:00-04:00",
+    "docId": 3025,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_07022026-3025",
     "minutes": null
   },
   {
@@ -3274,6 +3301,24 @@
     "docId": 2618,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02092026-2618",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_02092026-2618"
+  },
+  {
+    "title": "Waste Reduction Committee Meeting",
+    "board": "Beverly Waste Reduction Committee",
+    "date": "2026-02-05",
+    "posted": "2026-12-02T11:40:00-05:00",
+    "docId": 3023,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02052026-3023",
+    "minutes": null
+  },
+  {
+    "title": "Waste Reduction Committee Meeting",
+    "board": "Beverly Waste Reduction Committee",
+    "date": "2026-02-05",
+    "posted": "2026-02-03T11:43:00-05:00",
+    "docId": 3024,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02052026-3024",
+    "minutes": null
   },
   {
     "title": "Design Review Board Meeting",
