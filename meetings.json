@@ -1,11 +1,56 @@
 [
   {
+    "title": "Human Rights Committee Meeting",
+    "board": "Human Rights Committee",
+    "date": "2026-12-10",
+    "posted": "2026-12-04T08:59:00-05:00",
+    "docId": 3033,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3033",
+    "minutes": null
+  },
+  {
+    "title": "Commission on Disabilities Meeting",
+    "board": "Commission on Disabilities",
+    "date": "2026-12-10",
+    "posted": "2026-12-03T13:18:00-05:00",
+    "docId": 3030,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3030",
+    "minutes": null
+  },
+  {
     "title": "Financial Forecast Committee Meeting",
     "board": "Financial Forecasting Committee",
     "date": "2026-12-10",
     "posted": "2026-11-06T12:29:00-05:00",
     "docId": 2998,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-2998",
+    "minutes": null
+  },
+  {
+    "title": "Beverly Airport Subcommittee on Governance and Internal Policy Meeting",
+    "board": "Airport Commission",
+    "date": "2026-12-09",
+    "posted": "2026-12-03T11:39:00-05:00",
+    "docId": 3028,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12092026-3028",
+    "minutes": null
+  },
+  {
+    "title": "Public Services Committee/Committee of the Whole Meeting",
+    "board": "City Council",
+    "date": "2026-12-08",
+    "posted": "2026-12-03T17:55:00-05:00",
+    "docId": 3032,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3032",
+    "minutes": null
+  },
+  {
+    "title": "Conservation Commission Meeting",
+    "board": "Conservation Commission",
+    "date": "2026-12-08",
+    "posted": "2026-12-03T14:39:00-05:00",
+    "docId": 3031,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3031",
     "minutes": null
   },
   {
@@ -24,6 +69,15 @@
     "posted": "2026-12-02T15:11:00-05:00",
     "docId": 3026,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3026",
+    "minutes": null
+  },
+  {
+    "title": "Regular Ciity Council Meeting",
+    "board": "City Council",
+    "date": "2026-12-07",
+    "posted": "2026-12-03T13:15:00-05:00",
+    "docId": 3029,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12072026-3029",
     "minutes": null
   },
   {
@@ -744,7 +798,7 @@
     "posted": "2026-10-06T09:00:00-04:00",
     "docId": 2942,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10082026-2942",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10082026-2942"
   },
   {
     "title": "Beverly Deficit Reduction Committee )Beverly Homeowner Rehabilitation Program update and request to share the program availability.",
