@@ -1,5 +1,23 @@
 [
   {
+    "title": "Community Preservation Committee Meeting",
+    "board": "Community Preservation Committee",
+    "date": "2026-12-17",
+    "posted": "2026-12-07T13:07:00-05:00",
+    "docId": 3036,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3036",
+    "minutes": null
+  },
+  {
+    "title": "Northeast Massachusetts Mosquito Control and Wetlands Management District Meeting",
+    "board": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District",
+    "date": "2026-12-10",
+    "posted": "2026-12-07T09:00:00-05:00",
+    "docId": 3034,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3034",
+    "minutes": null
+  },
+  {
     "title": "Human Rights Committee Meeting",
     "board": "Human Rights Committee",
     "date": "2026-12-10",
@@ -24,6 +42,15 @@
     "posted": "2026-11-06T12:29:00-05:00",
     "docId": 2998,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-2998",
+    "minutes": null
+  },
+  {
+    "title": "Historic Districts Commission",
+    "board": "Historic District Commission",
+    "date": "2026-12-09",
+    "posted": "2026-12-07T13:05:00-05:00",
+    "docId": 3035,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12092026-3035",
     "minutes": null
   },
   {
@@ -420,7 +447,7 @@
     "posted": "2026-10-27T08:47:00-04:00",
     "docId": 2978,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11092026-2978",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11092026-2978"
   },
   {
     "title": "Beverly License Board",
@@ -2913,7 +2940,7 @@
     "posted": "2026-03-16T17:31:00-04:00",
     "docId": 2675,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03182026-2675",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03182026-2675"
   },
   {
     "title": "Clean Energy Advisory Committee Meeting",

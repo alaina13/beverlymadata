@@ -2,7 +2,7 @@
   {
     "title": "Legal Affairs / Committee of the Whole Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4023",
-    "pubDate": "2026-11-25T16:06:16-05:00",
+    "pubDate": "2026-12-07T08:58:14-05:00",
     "eventDate": "December 7, 2026",
     "eventTime": "06:00 PM",
     "location": "Beverly, MA 01915",
@@ -79,13 +79,13 @@
   {
     "title": "Historic Districts Commission Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3528",
-    "pubDate": "2026-11-19T13:04:39-05:00",
+    "pubDate": "2026-12-07T13:06:15-05:00",
     "eventDate": "December 9, 2026",
-    "eventTime": "07:00 PM",
+    "eventTime": "06:30 PM",
     "location": "175 Cabot Street (Temp. City Hall)<br>1st Floor Conference RoomBeverly, MA 01915",
     "board": "Historic District Commission",
     "sortDate": "2026-12-09T00:00:00+00:00",
-    "agendaDocId": null
+    "agendaDocId": 3035
   },
   {
     "title": "Economic and Community Development Council Meeting",
@@ -97,6 +97,17 @@
     "board": "Other",
     "sortDate": "2026-12-10T00:00:00+00:00",
     "agendaDocId": null
+  },
+  {
+    "title": "Northeast Massachusetts Mosquito Control Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4038",
+    "pubDate": "2026-12-07T09:01:01-05:00",
+    "eventDate": "December 10, 2026",
+    "eventTime": "09:30 AM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-10T00:00:00+00:00",
+    "agendaDocId": 3034
   },
   {
     "title": "Commission on Disabilities Meeting",
@@ -145,12 +156,45 @@
   {
     "title": "Community Preservation Committee Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3575",
-    "pubDate": "2026-05-28T11:37:23-05:00",
+    "pubDate": "2026-12-07T13:07:19-05:00",
     "eventDate": "December 17, 2026",
     "eventTime": "07:00 PM",
     "location": "Beverly Police Department<br>175 Elliott StreetBeverly, MA 01915",
     "board": "Other",
     "sortDate": "2026-12-17T00:00:00+00:00",
+    "agendaDocId": 3036
+  },
+  {
+    "title": "Legal Affairs/Committee of the Whole Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4036",
+    "pubDate": "2026-12-04T10:32:02-05:00",
+    "eventDate": "December 21, 2026",
+    "eventTime": "06:00 PM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-21T00:00:00+00:00",
+    "agendaDocId": null
+  },
+  {
+    "title": "Special City Council Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4037",
+    "pubDate": "2026-12-04T11:48:11-05:00",
+    "eventDate": "December 21, 2026",
+    "eventTime": "06:30 PM",
+    "location": "Beverly, MA 01915",
+    "board": "City Council",
+    "sortDate": "2026-12-21T00:00:00+00:00",
+    "agendaDocId": null
+  },
+  {
+    "title": "Regular City Council Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3563",
+    "pubDate": "2025-12-09T15:50:42-05:00",
+    "eventDate": "December 21, 2026",
+    "eventTime": "07:00 PM",
+    "location": "Beverly, MA 01915",
+    "board": "City Council",
+    "sortDate": "2026-12-21T00:00:00+00:00",
     "agendaDocId": null
   }
 ]
