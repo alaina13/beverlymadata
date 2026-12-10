@@ -9,6 +9,24 @@
     "minutes": null
   },
   {
+    "title": "Clean Energy Advisory Committee Meeting",
+    "board": "Clean Energy Advisory Committee",
+    "date": "2026-12-16",
+    "posted": "2026-12-09T12:12:00-05:00",
+    "docId": 3037,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12162026-3037",
+    "minutes": null
+  },
+  {
+    "title": "Beverly Airport Commission Meeting",
+    "board": "Airport Commission",
+    "date": "2026-12-14",
+    "posted": "2026-12-09T16:00:00-05:00",
+    "docId": 3038,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12142026-3038",
+    "minutes": null
+  },
+  {
     "title": "Northeast Massachusetts Mosquito Control and Wetlands Management District Meeting",
     "board": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District",
     "date": "2026-12-10",
@@ -312,7 +330,7 @@
     "posted": "2026-11-12T12:44:00-05:00",
     "docId": 3001,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11172026-3001",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11172026-3001"
   },
   {
     "title": "Planning Board Meeting",
