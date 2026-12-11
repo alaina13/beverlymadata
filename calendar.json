@@ -1,38 +1,5 @@
 [
   {
-    "title": "Beverly Airport Subcommission on Governance and Internal Policy Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4032",
-    "pubDate": "2026-12-03T11:39:31-05:00",
-    "eventDate": "December 9, 2026",
-    "eventTime": "11:30 AM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-09T00:00:00+00:00",
-    "agendaDocId": 3028
-  },
-  {
-    "title": "Historic Districts Commission Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3528",
-    "pubDate": "2026-12-07T13:06:15-05:00",
-    "eventDate": "December 9, 2026",
-    "eventTime": "06:30 PM",
-    "location": "175 Cabot Street (Temp. City Hall)<br>1st Floor Conference RoomBeverly, MA 01915",
-    "board": "Historic District Commission",
-    "sortDate": "2026-12-09T00:00:00+00:00",
-    "agendaDocId": 3035
-  },
-  {
-    "title": "Economic and Community Development Council Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3774",
-    "pubDate": "2026-05-28T11:43:55-05:00",
-    "eventDate": "December 10, 2026",
-    "eventTime": "08:30 AM",
-    "location": "Beverly Regional Airport<br>50 L. P. Henderson RoadBeverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-10T00:00:00+00:00",
-    "agendaDocId": null
-  },
-  {
     "title": "Northeast Massachusetts Mosquito Control Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4038",
     "pubDate": "2026-12-07T09:01:01-05:00",
@@ -66,9 +33,9 @@
     "agendaDocId": 2998
   },
   {
-    "title": "Human Rights Committee Meeting Agenda",
+    "title": "Human Rights Committee Meeting Agenda-CANCELLED",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4035",
-    "pubDate": "2026-12-04T08:59:10-05:00",
+    "pubDate": "2026-12-10T16:23:18-05:00",
     "eventDate": "December 10, 2026",
     "eventTime": "07:00 PM",
     "location": "Beverly, MA 01915",
@@ -88,15 +55,37 @@
     "agendaDocId": 3038
   },
   {
+    "title": "Salem and Beverly Water Supply Board Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4041",
+    "pubDate": "2026-12-10T10:23:19-05:00",
+    "eventDate": "December 15, 2026",
+    "eventTime": "11:00 AM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-15T00:00:00+00:00",
+    "agendaDocId": 3040
+  },
+  {
+    "title": "Trustees of the Beverly Public Library",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4042",
+    "pubDate": "2026-12-10T12:34:34-05:00",
+    "eventDate": "December 15, 2026",
+    "eventTime": "06:00 PM",
+    "location": "32 Essex StBeverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-15T00:00:00+00:00",
+    "agendaDocId": 3041
+  },
+  {
     "title": "Planning Board Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3634",
-    "pubDate": "2026-11-05T08:55:42-05:00",
+    "pubDate": "2026-12-10T09:36:09-05:00",
     "eventDate": "December 15, 2026",
     "eventTime": "07:00 PM",
     "location": "Beverly Middle School Library<br>502 Cabot StreetBeverly, MA 01915",
     "board": "Planning Board",
     "sortDate": "2026-12-15T00:00:00+00:00",
-    "agendaDocId": null
+    "agendaDocId": 3039
   },
   {
     "title": "Clean Energy Advisory Committee",

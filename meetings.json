@@ -18,6 +18,33 @@
     "minutes": null
   },
   {
+    "title": "Board of Trustees Beverly Library Meeting",
+    "board": "Board of Library Trustees",
+    "date": "2026-12-15",
+    "posted": "2026-12-10T12:34:00-05:00",
+    "docId": 3041,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3041",
+    "minutes": null
+  },
+  {
+    "title": "Salem and Beverly Water Supply Board Meeting",
+    "board": "Salem and Beverly Water Supply Board",
+    "date": "2026-12-15",
+    "posted": "2026-12-10T10:23:00-05:00",
+    "docId": 3040,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3040",
+    "minutes": null
+  },
+  {
+    "title": "Planning Board Meeting",
+    "board": "Planning Board",
+    "date": "2026-12-15",
+    "posted": "2026-12-10T09:35:00-05:00",
+    "docId": 3039,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3039",
+    "minutes": null
+  },
+  {
     "title": "Beverly Airport Commission Meeting",
     "board": "Airport Commission",
     "date": "2026-12-14",
@@ -36,15 +63,6 @@
     "minutes": null
   },
   {
-    "title": "Human Rights Committee Meeting",
-    "board": "Human Rights Committee",
-    "date": "2026-12-10",
-    "posted": "2026-12-04T08:59:00-05:00",
-    "docId": 3033,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3033",
-    "minutes": null
-  },
-  {
     "title": "Commission on Disabilities Meeting",
     "board": "Commission on Disabilities",
     "date": "2026-12-10",
@@ -60,6 +78,15 @@
     "posted": "2026-11-06T12:29:00-05:00",
     "docId": 2998,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-2998",
+    "minutes": null
+  },
+  {
+    "title": "Human Rights Committee Meeting - CANCELLED",
+    "board": "Human Rights Committee",
+    "date": "2026-12-10",
+    "posted": "",
+    "docId": 3033,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3033",
     "minutes": null
   },
   {
@@ -393,7 +420,7 @@
     "posted": "2026-11-05T13:13:00-05:00",
     "docId": 2992,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11122026-2992",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11122026-2992"
   },
   {
     "title": "Parks and Recreation Commission Meeting",
