@@ -1,49 +1,5 @@
 [
   {
-    "title": "Northeast Massachusetts Mosquito Control Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4038",
-    "pubDate": "2026-12-07T09:01:01-05:00",
-    "eventDate": "December 10, 2026",
-    "eventTime": "09:30 AM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-10T00:00:00+00:00",
-    "agendaDocId": 3034
-  },
-  {
-    "title": "Commission on Disabilities Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4033",
-    "pubDate": "2026-12-03T13:18:16-05:00",
-    "eventDate": "December 10, 2026",
-    "eventTime": "12:00 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Commission on Disabilities",
-    "sortDate": "2026-12-10T00:00:00+00:00",
-    "agendaDocId": 3030
-  },
-  {
-    "title": "Financial Forecast Committee Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3973",
-    "pubDate": "2026-11-06T12:30:01-05:00",
-    "eventDate": "December 10, 2026",
-    "eventTime": "06:30 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-10T00:00:00+00:00",
-    "agendaDocId": 2998
-  },
-  {
-    "title": "Human Rights Committee Meeting Agenda-CANCELLED",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4035",
-    "pubDate": "2026-12-10T16:23:18-05:00",
-    "eventDate": "December 10, 2026",
-    "eventTime": "07:00 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-10T00:00:00+00:00",
-    "agendaDocId": 3033
-  },
-  {
     "title": "Beverly Regional Airport Commission Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4040",
     "pubDate": "2026-12-09T16:00:35-05:00",
@@ -77,6 +33,17 @@
     "agendaDocId": 3041
   },
   {
+    "title": "Board of Health Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4043",
+    "pubDate": "2026-12-11T09:41:45-05:00",
+    "eventDate": "December 15, 2026",
+    "eventTime": "06:30 PM",
+    "location": "Beverly, MA 01915",
+    "board": "Board of Health",
+    "sortDate": "2026-12-15T00:00:00+00:00",
+    "agendaDocId": 3042
+  },
+  {
     "title": "Planning Board Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3634",
     "pubDate": "2026-12-10T09:36:09-05:00",
@@ -86,6 +53,17 @@
     "board": "Planning Board",
     "sortDate": "2026-12-15T00:00:00+00:00",
     "agendaDocId": 3039
+  },
+  {
+    "title": "South Essex Sewerage Board Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4044",
+    "pubDate": "2026-12-11T10:59:22-05:00",
+    "eventDate": "December 16, 2026",
+    "eventTime": "01:00 PM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-16T00:00:00+00:00",
+    "agendaDocId": 3043
   },
   {
     "title": "Clean Energy Advisory Committee",

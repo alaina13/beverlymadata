@@ -9,12 +9,30 @@
     "minutes": null
   },
   {
+    "title": "South Essex Sewerage Board Meeting",
+    "board": "South Essex Sewerage Board",
+    "date": "2026-12-16",
+    "posted": "2026-12-11T10:59:00-05:00",
+    "docId": 3043,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12162026-3043",
+    "minutes": null
+  },
+  {
     "title": "Clean Energy Advisory Committee Meeting",
     "board": "Clean Energy Advisory Committee",
     "date": "2026-12-16",
     "posted": "2026-12-09T12:12:00-05:00",
     "docId": 3037,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12162026-3037",
+    "minutes": null
+  },
+  {
+    "title": "Board of Health Meeting",
+    "board": "Board of Health",
+    "date": "2026-12-15",
+    "posted": "2026-12-11T09:41:00-05:00",
+    "docId": 3042,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3042",
     "minutes": null
   },
   {
@@ -213,7 +231,7 @@
     "posted": "2026-11-06T12:29:00-05:00",
     "docId": 2996,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11302026-2996",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11302026-2996"
   },
   {
     "title": "Zoning Board of Appeals Meting",
