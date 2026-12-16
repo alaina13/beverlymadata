@@ -33,17 +33,6 @@
     "agendaDocId": 3042
   },
   {
-    "title": "Planning Board Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3634",
-    "pubDate": "2026-12-10T09:36:09-05:00",
-    "eventDate": "December 15, 2026",
-    "eventTime": "07:00 PM",
-    "location": "Beverly Middle School Library<br>502 Cabot StreetBeverly, MA 01915",
-    "board": "Planning Board",
-    "sortDate": "2026-12-15T00:00:00+00:00",
-    "agendaDocId": 3039
-  },
-  {
     "title": "South Essex Sewerage Board Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4044",
     "pubDate": "2026-12-11T10:59:22-05:00",
@@ -66,6 +55,17 @@
     "agendaDocId": 3037
   },
   {
+    "title": "Beverly Housing Authority Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4048",
+    "pubDate": "2026-12-15T20:58:44-05:00",
+    "eventDate": "December 17, 2026",
+    "eventTime": "10:00 AM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-17T00:00:00+00:00",
+    "agendaDocId": 3046
+  },
+  {
     "title": "Veterans Advisory Council Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4045",
     "pubDate": "2026-12-14T15:40:32-05:00",
@@ -75,6 +75,17 @@
     "board": "Other",
     "sortDate": "2026-12-17T00:00:00+00:00",
     "agendaDocId": 3044
+  },
+  {
+    "title": "Beverly Retirement Board Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4046",
+    "pubDate": "2026-12-15T12:08:07-05:00",
+    "eventDate": "December 17, 2026",
+    "eventTime": "06:00 PM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-17T00:00:00+00:00",
+    "agendaDocId": 3045
   },
   {
     "title": "Community Preservation Committee Meeting",
@@ -91,6 +102,17 @@
     "title": "Legal Affairs/Committee of the Whole Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4036",
     "pubDate": "2026-12-04T10:32:02-05:00",
+    "eventDate": "December 21, 2026",
+    "eventTime": "06:00 PM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2026-12-21T00:00:00+00:00",
+    "agendaDocId": null
+  },
+  {
+    "title": "Legal Affairs / Committee of the Whole Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4047",
+    "pubDate": "2026-12-15T14:14:18-05:00",
     "eventDate": "December 21, 2026",
     "eventTime": "06:00 PM",
     "location": "Beverly, MA 01915",

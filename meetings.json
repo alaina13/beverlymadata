@@ -1,5 +1,23 @@
 [
   {
+    "title": "Beverly Housing Authority Meeting",
+    "board": "Beverly Housing Authority",
+    "date": "2026-12-17",
+    "posted": "2026-12-15T20:58:00-05:00",
+    "docId": 3046,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3046",
+    "minutes": null
+  },
+  {
+    "title": "Beverly Retirement Board Meeting",
+    "board": "Contributory Retirement Board",
+    "date": "2026-12-17",
+    "posted": "2026-12-15T12:07:00-05:00",
+    "docId": 3045,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3045",
+    "minutes": null
+  },
+  {
     "title": "Veterans Advisory Council Meeting",
     "board": "Veterans Advisory Committee",
     "date": "2026-12-17",
@@ -2337,7 +2355,7 @@
     "posted": "2026-05-19T09:44:00-04:00",
     "docId": 2759,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05262026-2759",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05262026-2759"
   },
   {
     "title": "Clean Energy Advisory Committee Meeting",
@@ -2409,7 +2427,7 @@
     "posted": "2026-05-14T15:51:00-04:00",
     "docId": 2754,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05182026-2754",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05182026-2754"
   },
   {
     "title": "Bicycle and Pedestrian Advisory Committee Meeting",
@@ -2517,7 +2535,7 @@
     "posted": "2026-04-30T15:19:00-04:00",
     "docId": 2734,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05042026-2734",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05042026-2734"
   },
   {
     "title": "Beverly Housing Authority Meeting",
