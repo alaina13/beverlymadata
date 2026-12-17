@@ -1,27 +1,5 @@
 [
   {
-    "title": "South Essex Sewerage Board Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4044",
-    "pubDate": "2026-12-11T10:59:22-05:00",
-    "eventDate": "December 16, 2026",
-    "eventTime": "01:00 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-16T00:00:00+00:00",
-    "agendaDocId": 3043
-  },
-  {
-    "title": "Clean Energy Advisory Committee",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4039",
-    "pubDate": "2026-12-09T12:12:45-05:00",
-    "eventDate": "December 16, 2026",
-    "eventTime": "06:30 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-16T00:00:00+00:00",
-    "agendaDocId": 3037
-  },
-  {
     "title": "Beverly Housing Authority Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4048",
     "pubDate": "2026-12-15T20:58:44-05:00",
@@ -68,24 +46,13 @@
   {
     "title": "Legal Affairs/Committee of the Whole Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4036",
-    "pubDate": "2026-12-04T10:32:02-05:00",
+    "pubDate": "2026-12-17T10:30:24-05:00",
     "eventDate": "December 21, 2026",
     "eventTime": "06:00 PM",
     "location": "Beverly, MA 01915",
     "board": "Other",
     "sortDate": "2026-12-21T00:00:00+00:00",
-    "agendaDocId": null
-  },
-  {
-    "title": "Legal Affairs / Committee of the Whole Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4047",
-    "pubDate": "2026-12-15T14:14:18-05:00",
-    "eventDate": "December 21, 2026",
-    "eventTime": "06:00 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-21T00:00:00+00:00",
-    "agendaDocId": null
+    "agendaDocId": 3047
   },
   {
     "title": "Special City Council Meeting",
