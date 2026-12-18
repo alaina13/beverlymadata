@@ -1,5 +1,23 @@
 [
   {
+    "title": "Regular City Council Meeting",
+    "board": "City Council",
+    "date": "2026-12-21",
+    "posted": "2026-12-17T15:12:00-05:00",
+    "docId": 3050,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12212026-3050",
+    "minutes": null
+  },
+  {
+    "title": "Special City Council Meeting",
+    "board": "City Council",
+    "date": "2026-12-21",
+    "posted": "2026-12-17T14:58:00-05:00",
+    "docId": 3048,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12212026-3048",
+    "minutes": null
+  },
+  {
     "title": "Legal Affairs / Committee of the Whole Meeting",
     "board": "City Council",
     "date": "2026-12-21",

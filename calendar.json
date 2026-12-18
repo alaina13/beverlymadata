@@ -1,49 +1,5 @@
 [
   {
-    "title": "Beverly Housing Authority Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4048",
-    "pubDate": "2026-12-15T20:58:44-05:00",
-    "eventDate": "December 17, 2026",
-    "eventTime": "10:00 AM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-17T00:00:00+00:00",
-    "agendaDocId": 3046
-  },
-  {
-    "title": "Veterans Advisory Council Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4045",
-    "pubDate": "2026-12-14T15:40:32-05:00",
-    "eventDate": "December 17, 2026",
-    "eventTime": "05:00 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-17T00:00:00+00:00",
-    "agendaDocId": 3044
-  },
-  {
-    "title": "Beverly Retirement Board Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4046",
-    "pubDate": "2026-12-15T12:08:07-05:00",
-    "eventDate": "December 17, 2026",
-    "eventTime": "06:00 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-17T00:00:00+00:00",
-    "agendaDocId": 3045
-  },
-  {
-    "title": "Community Preservation Committee Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3575",
-    "pubDate": "2026-12-07T13:07:19-05:00",
-    "eventDate": "December 17, 2026",
-    "eventTime": "07:00 PM",
-    "location": "Beverly Police Department<br>175 Elliott StreetBeverly, MA 01915",
-    "board": "Other",
-    "sortDate": "2026-12-17T00:00:00+00:00",
-    "agendaDocId": 3036
-  },
-  {
     "title": "Legal Affairs/Committee of the Whole Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4036",
     "pubDate": "2026-12-17T10:30:24-05:00",
@@ -57,24 +13,24 @@
   {
     "title": "Special City Council Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4037",
-    "pubDate": "2026-12-04T11:48:11-05:00",
+    "pubDate": "2026-12-17T14:58:19-05:00",
     "eventDate": "December 21, 2026",
     "eventTime": "06:30 PM",
     "location": "Beverly, MA 01915",
     "board": "City Council",
     "sortDate": "2026-12-21T00:00:00+00:00",
-    "agendaDocId": null
+    "agendaDocId": 3048
   },
   {
     "title": "Regular City Council Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3563",
-    "pubDate": "2025-12-09T15:50:42-05:00",
+    "pubDate": "2026-12-18T04:07:45-05:00",
     "eventDate": "December 21, 2026",
     "eventTime": "07:00 PM",
     "location": "Beverly, MA 01915",
     "board": "City Council",
     "sortDate": "2026-12-21T00:00:00+00:00",
-    "agendaDocId": null
+    "agendaDocId": 3050
   },
   {
     "title": "Conservation Commission Meeting",
