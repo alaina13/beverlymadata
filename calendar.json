@@ -42,5 +42,27 @@
     "board": "Conservation Commission",
     "sortDate": "2026-12-29T00:00:00+00:00",
     "agendaDocId": null
+  },
+  {
+    "title": "Public Services/Committee of the Whole Meeting Agenda",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4026",
+    "pubDate": "2026-12-02T11:04:14-05:00",
+    "eventDate": "January 4, 2027",
+    "eventTime": "06:30 PM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2027-01-04T00:00:00+00:00",
+    "agendaDocId": null
+  },
+  {
+    "title": "Regular City Council Meeting",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3856",
+    "pubDate": "2026-09-04T15:43:31-05:00",
+    "eventDate": "January 4, 2027",
+    "eventTime": "07:00 PM",
+    "location": "Beverly, MA 01915",
+    "board": "City Council",
+    "sortDate": "2027-01-04T00:00:00+00:00",
+    "agendaDocId": null
   }
 ]
