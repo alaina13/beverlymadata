@@ -1,5 +1,14 @@
 [
   {
+    "title": "Parking and Traffic Commission Meeting",
+    "board": "Parking & Traffic Commission",
+    "date": "2027-01-05",
+    "posted": "2026-12-21T15:45:00-05:00",
+    "docId": 3051,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052027-3051",
+    "minutes": null
+  },
+  {
     "title": "Regular City Council Meeting",
     "board": "City Council",
     "date": "2026-12-21",
@@ -267,15 +276,6 @@
     "posted": "2026-11-25T14:33:00-05:00",
     "docId": 3019,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12022026-3019",
-    "minutes": null
-  },
-  {
-    "title": "Parking and Traffic Commission Meeting",
-    "board": "Parking & Traffic Commission",
-    "date": "2026-12-01",
-    "posted": "2026-11-24T15:01:00-05:00",
-    "docId": 3018,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12012026-3018",
     "minutes": null
   },
   {
@@ -612,15 +612,6 @@
     "minutes": null
   },
   {
-    "title": "Parking and Traffic Commission Meeting",
-    "board": "Parking & Traffic Commission",
-    "date": "2026-11-04",
-    "posted": "",
-    "docId": 2982,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11042026-2982",
-    "minutes": null
-  },
-  {
     "title": "Beverly Retirment Board Meeting",
     "board": "Contributory Retirement Board",
     "date": "2026-10-29",
@@ -898,15 +889,6 @@
     "docId": 2948,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10132026-2948",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10132026-2948"
-  },
-  {
-    "title": "Meeting for Parking & Traffic Commission meeting",
-    "board": "Parking & Traffic Commission",
-    "date": "2026-10-13",
-    "posted": "2026-10-07T16:40:00-04:00",
-    "docId": 2947,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10132026-2947",
-    "minutes": null
   },
   {
     "title": "Beverly Regional Airport Commission Meeting",
@@ -1386,15 +1368,6 @@
     "minutes": null
   },
   {
-    "title": "Parking and Traffic Commission Meeting",
-    "board": "Parking & Traffic Commission",
-    "date": "2026-09-08",
-    "posted": "2026-09-03T15:20:00-04:00",
-    "docId": 2889,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09082026-2889",
-    "minutes": null
-  },
-  {
     "title": "Council on Aging Board of Directors Meeting",
     "board": "Council on Aging",
     "date": "2026-09-08",
@@ -1644,15 +1617,6 @@
     "posted": "2026-07-31T14:51:00-04:00",
     "docId": 2857,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_08052026-2857",
-    "minutes": null
-  },
-  {
-    "title": "Parking and Traffic Commission Meeting",
-    "board": "Parking & Traffic Commission",
-    "date": "2026-08-04",
-    "posted": "2026-07-30T18:43:00-04:00",
-    "docId": 2855,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_08042026-2855",
     "minutes": null
   },
   {
@@ -2781,15 +2745,6 @@
     "minutes": null
   },
   {
-    "title": "Parking and Traffic Commission",
-    "board": "Parking & Traffic Commission",
-    "date": "2026-04-14",
-    "posted": "2026-04-06T13:46:00-04:00",
-    "docId": 2704,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04142026-2704",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04142026-2704"
-  },
-  {
     "title": "Beverly Regional Airport Commission Meeting",
     "board": "Airport Commission",
     "date": "2026-04-13",
@@ -3850,15 +3805,6 @@
     "docId": 2575,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01072026-2575",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_01072026-2575"
-  },
-  {
-    "title": "Parking and Traffic Commission",
-    "board": "Parking & Traffic Commission",
-    "date": "2026-01-06",
-    "posted": "2025-12-23T12:02:00-05:00",
-    "docId": 2576,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01062026-2576",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_01062026-2576"
   },
   {
     "title": "Regular City Council Meeting and Inauguration",
