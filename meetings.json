@@ -1,11 +1,38 @@
 [
   {
+    "title": "Community Preservation Committee Regular Meeting",
+    "board": "Community Preservation Committee",
+    "date": "2027-01-05",
+    "posted": "2026-12-22T14:13:00-05:00",
+    "docId": 3053,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052027-3053",
+    "minutes": null
+  },
+  {
+    "title": "Community Preservation Committee Regular Meeting",
+    "board": "Community Preservation Committee",
+    "date": "2027-01-05",
+    "posted": "2026-12-22T14:03:00-05:00",
+    "docId": 3052,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052027-3052",
+    "minutes": null
+  },
+  {
     "title": "Parking and Traffic Commission Meeting",
     "board": "Parking & Traffic Commission",
     "date": "2027-01-05",
     "posted": "2026-12-21T15:45:00-05:00",
     "docId": 3051,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052027-3051",
+    "minutes": null
+  },
+  {
+    "title": "Conservation Commission Meeting",
+    "board": "Conservation Commission",
+    "date": "2026-12-29",
+    "posted": "2026-12-23T09:56:00-05:00",
+    "docId": 3054,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12292026-3054",
     "minutes": null
   },
   {
@@ -60,15 +87,6 @@
     "posted": "2026-12-14T15:40:00-05:00",
     "docId": 3044,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3044",
-    "minutes": null
-  },
-  {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-12-17",
-    "posted": "2026-12-07T13:07:00-05:00",
-    "docId": 3036,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3036",
     "minutes": null
   },
   {
@@ -378,15 +396,6 @@
     "minutes": null
   },
   {
-    "title": "Community Preservation Committee Regular Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-11-19",
-    "posted": "2026-11-04T11:19:00-05:00",
-    "docId": 2985,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11192026-2985",
-    "minutes": null
-  },
-  {
     "title": "Board of Assessors Meeting",
     "board": "Board of Assessors",
     "date": "2026-11-19",
@@ -672,7 +681,7 @@
     "posted": "2026-10-21T09:00:00-04:00",
     "docId": 2972,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10272026-2972",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10272026-2972"
   },
   {
     "title": "Revised Special City Council Meeting",
@@ -835,15 +844,6 @@
     "docId": 2953,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10152026-2953",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10152026-2953"
-  },
-  {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-10-15",
-    "posted": "2026-10-08T13:52:00-04:00",
-    "docId": 2949,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10152026-2949",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10152026-2949"
   },
   {
     "title": "CANCELLED Salem and Beverly Water Supply Board Meeting",
@@ -1188,15 +1188,6 @@
     "minutes": null
   },
   {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-09-17",
-    "posted": "",
-    "docId": 2900,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09172026-2900",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_09172026-2900"
-  },
-  {
     "title": "Beverly City Council Budget/Management Analyst Preliminary Screening Committee Meeting",
     "board": "City Council",
     "date": "2026-09-16",
@@ -1341,15 +1332,6 @@
     "minutes": null
   },
   {
-    "title": "Community Preservation Committee Public Hearing and Launch of Grant Funding Round 14",
-    "board": "Community Preservation Committee",
-    "date": "2026-09-10",
-    "posted": "2026-09-02T12:05:00-04:00",
-    "docId": 2885,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09102026-2885",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_09102026-2885"
-  },
-  {
     "title": "Beverly Bicycle & Pedestrian Advisory Committee Meeting",
     "board": "Bicycle and Pedestrian Advisory Committee",
     "date": "2026-09-10",
@@ -1483,15 +1465,6 @@
     "docId": 2874,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_08262026-2874",
     "minutes": null
-  },
-  {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-08-20",
-    "posted": "2026-08-06T12:17:00-04:00",
-    "docId": 2866,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_08202026-2866",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_08202026-2866"
   },
   {
     "title": "Harbor Management Authority Meeting",
@@ -2007,15 +1980,6 @@
     "minutes": null
   },
   {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-06-18",
-    "posted": "2026-06-04T15:54:00-04:00",
-    "docId": 2788,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06182026-2788",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_06182026-2788"
-  },
-  {
     "title": "Harbor Management Authority Meeting",
     "board": "Harbor Management Authority",
     "date": "2026-06-17",
@@ -2367,15 +2331,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05212026-2750"
   },
   {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-05-21",
-    "posted": "2026-05-06T15:53:00-04:00",
-    "docId": 2739,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05212026-2739",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05212026-2739"
-  },
-  {
     "title": "Beverly Housing Authority Meeting - REVISED",
     "board": "Beverly Housing Authority",
     "date": "2026-05-21",
@@ -2691,15 +2646,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04162026-2713"
   },
   {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-04-16",
-    "posted": "2026-04-02T12:47:00-04:00",
-    "docId": 2699,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04162026-2699",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04162026-2699"
-  },
-  {
     "title": "Harbor Managament Authority Meeting",
     "board": "Harbor Management Authority",
     "date": "2026-04-15",
@@ -2995,15 +2941,6 @@
     "docId": 2673,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03192026-2673",
     "minutes": null
-  },
-  {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-03-19",
-    "posted": "2026-03-11T15:53:00-04:00",
-    "docId": 2663,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03192026-2663",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03192026-2663"
   },
   {
     "title": "Joint Meeting of the Beverly City Council and Beverly School Committee Meeting",
@@ -3339,15 +3276,6 @@
     "minutes": null
   },
   {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-02-19",
-    "posted": "",
-    "docId": 2628,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02192026-2628",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_02192026-2628"
-  },
-  {
     "title": "Beverly Harbor Management Authority",
     "board": "Harbor Management Authority",
     "date": "2026-02-18",
@@ -3616,15 +3544,6 @@
     "docId": 2599,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01222026-2599",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_01222026-2599"
-  },
-  {
-    "title": "Community Preservation Committee Meeting",
-    "board": "Community Preservation Committee",
-    "date": "2026-01-22",
-    "posted": "2026-01-12T14:51:00-05:00",
-    "docId": 2595,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01222026-2595",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_01222026-2595"
   },
   {
     "title": "South Essex Sewearge District Meeting",
