@@ -2,6 +2,15 @@
   {
     "title": "Community Preservation Committee Regular Meeting",
     "board": "Community Preservation Committee",
+    "date": "2027-01-06",
+    "posted": "2026-12-24T08:57:00-05:00",
+    "docId": 3057,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01062027-3057",
+    "minutes": null
+  },
+  {
+    "title": "Community Preservation Committee Regular Meeting",
+    "board": "Community Preservation Committee",
     "date": "2027-01-05",
     "posted": "2026-12-22T14:13:00-05:00",
     "docId": 3053,
@@ -27,39 +36,30 @@
     "minutes": null
   },
   {
+    "title": "Legal Affairs / Committee of the Whole Meeting",
+    "board": "City Council",
+    "date": "2027-01-04",
+    "posted": "2026-12-23T13:28:00-05:00",
+    "docId": 3056,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3056",
+    "minutes": null
+  },
+  {
+    "title": "Public Services / Committee of the Whole Meeting",
+    "board": "City Council",
+    "date": "2027-01-04",
+    "posted": "2026-12-23T13:27:00-05:00",
+    "docId": 3055,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3055",
+    "minutes": null
+  },
+  {
     "title": "Conservation Commission Meeting",
     "board": "Conservation Commission",
     "date": "2026-12-29",
     "posted": "2026-12-23T09:56:00-05:00",
     "docId": 3054,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12292026-3054",
-    "minutes": null
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-12-21",
-    "posted": "2026-12-17T15:12:00-05:00",
-    "docId": 3050,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12212026-3050",
-    "minutes": null
-  },
-  {
-    "title": "Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-12-21",
-    "posted": "2026-12-17T14:58:00-05:00",
-    "docId": 3048,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12212026-3048",
-    "minutes": null
-  },
-  {
-    "title": "Legal Affairs / Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-12-21",
-    "posted": "2026-12-17T10:28:00-05:00",
-    "docId": 3047,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12212026-3047",
     "minutes": null
   },
   {
@@ -207,15 +207,6 @@
     "minutes": null
   },
   {
-    "title": "Public Services Committee/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-12-08",
-    "posted": "2026-12-03T17:55:00-05:00",
-    "docId": 3032,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3032",
-    "minutes": null
-  },
-  {
     "title": "Conservation Commission Meeting",
     "board": "Conservation Commission",
     "date": "2026-12-08",
@@ -240,24 +231,6 @@
     "posted": "2026-12-02T15:11:00-05:00",
     "docId": 3026,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3026",
-    "minutes": null
-  },
-  {
-    "title": "Regular Ciity Council Meeting",
-    "board": "City Council",
-    "date": "2026-12-07",
-    "posted": "2026-12-03T13:15:00-05:00",
-    "docId": 3029,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12072026-3029",
-    "minutes": null
-  },
-  {
-    "title": "Legal Affairs / Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-12-07",
-    "posted": "2026-11-25T16:05:00-05:00",
-    "docId": 3020,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12072026-3020",
     "minutes": null
   },
   {
@@ -315,24 +288,6 @@
     "minutes": null
   },
   {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-11-23",
-    "posted": "2026-11-19T13:06:00-05:00",
-    "docId": 3016,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11232026-3016",
-    "minutes": null
-  },
-  {
-    "title": "Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-11-23",
-    "posted": "2026-11-17T12:58:00-05:00",
-    "docId": 3014,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11232026-3014",
-    "minutes": null
-  },
-  {
     "title": "Beverly Housing Authority Meeting",
     "board": "Beverly Housing Authority",
     "date": "2026-11-19",
@@ -375,15 +330,6 @@
     "posted": "2026-11-16T10:42:00-05:00",
     "docId": 3008,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11192026-3008",
-    "minutes": null
-  },
-  {
-    "title": "Finance and Property Subcommittee Meeting",
-    "board": "City Council",
-    "date": "2026-11-19",
-    "posted": "2026-11-12T14:50:00-05:00",
-    "docId": 3005,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11192026-3005",
     "minutes": null
   },
   {
@@ -549,15 +495,6 @@
     "minutes": null
   },
   {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-11-09",
-    "posted": "2026-11-05T13:08:00-05:00",
-    "docId": 2991,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11092026-2991",
-    "minutes": null
-  },
-  {
     "title": "Beverly Regional Airport Commission Meeting",
     "board": "Airport Commission",
     "date": "2026-11-09",
@@ -565,15 +502,6 @@
     "docId": 2986,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11092026-2986",
     "minutes": null
-  },
-  {
-    "title": "City Council Budget Analyst Screening Committee Meeting",
-    "board": "City Council",
-    "date": "2026-11-09",
-    "posted": "2026-10-27T08:47:00-04:00",
-    "docId": 2978,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11092026-2978",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_11092026-2978"
   },
   {
     "title": "Beverly License Board",
@@ -684,33 +612,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10272026-2972"
   },
   {
-    "title": "Revised Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-10-27",
-    "posted": "",
-    "docId": 2971,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10272026-2971",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10272026-2971"
-  },
-  {
-    "title": "Public Services Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-10-26",
-    "posted": "2026-10-06T08:53:00-04:00",
-    "docId": 2941,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10262026-2941",
-    "minutes": null
-  },
-  {
-    "title": "Revised Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-10-26",
-    "posted": "",
-    "docId": 2970,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10262026-2970",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10262026-2970"
-  },
-  {
     "title": "Veterans Advisory Council Meeting",
     "board": "Veterans Advisory Committee",
     "date": "2026-10-22",
@@ -810,24 +711,6 @@
     "minutes": null
   },
   {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-10-19",
-    "posted": "2026-10-15T13:15:00-04:00",
-    "docId": 2958,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10192026-2958",
-    "minutes": null
-  },
-  {
-    "title": "Joint Meeting Legal Affairs/Public Services/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-10-19",
-    "posted": "2026-09-21T14:52:00-04:00",
-    "docId": 2927,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10192026-2927",
-    "minutes": null
-  },
-  {
     "title": "Beverly Retirement Board Special Meeing",
     "board": "Contributory Retirement Board",
     "date": "2026-10-16",
@@ -862,15 +745,6 @@
     "docId": 2954,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10142026-2954",
     "minutes": null
-  },
-  {
-    "title": "City Council Budget Analyst Preliminary Committee Meeting",
-    "board": "City Council",
-    "date": "2026-10-14",
-    "posted": "2026-10-09T07:18:00-04:00",
-    "docId": 2952,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10142026-2952",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10142026-2952"
   },
   {
     "title": "Beverly Housing Authority Meeting",
@@ -972,33 +846,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10062026-2935"
   },
   {
-    "title": "Budget Management Analyst Preliminary Screening Committee Meeting (PDF",
-    "board": "City Council",
-    "date": "2026-10-06",
-    "posted": "2026-09-25T08:44:00-04:00",
-    "docId": 2934,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10062026-2934",
-    "minutes": null
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-10-05",
-    "posted": "2026-10-01T14:42:00-04:00",
-    "docId": 2938,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10052026-2938",
-    "minutes": null
-  },
-  {
-    "title": "Budget Management Analyst Preliminary Screening Committee Meeting",
-    "board": "City Council",
-    "date": "2026-10-05",
-    "posted": "2026-09-25T08:43:00-04:00",
-    "docId": 2933,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10052026-2933",
-    "minutes": null
-  },
-  {
     "title": "Beverly License Board Meeting",
     "board": "Licensing Board",
     "date": "2026-10-01",
@@ -1014,15 +861,6 @@
     "posted": "2026-09-24T13:28:00-04:00",
     "docId": 2930,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10012026-2930",
-    "minutes": null
-  },
-  {
-    "title": "CANCELLED Budget Managment Analyst Preliminary Screening Committee Meeting",
-    "board": "City Council",
-    "date": "2026-10-01",
-    "posted": "",
-    "docId": 2932,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10012026-2932",
     "minutes": null
   },
   {
@@ -1053,24 +891,6 @@
     "minutes": null
   },
   {
-    "title": "Budget Managment Analyst Preliminary Screening Commitee Meeting",
-    "board": "City Council",
-    "date": "2026-09-28",
-    "posted": "2026-09-18T07:42:00-04:00",
-    "docId": 2918,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09282026-2918",
-    "minutes": null
-  },
-  {
-    "title": "Budget Managment Analyst Preliminary Screening Commitee Meeting",
-    "board": "City Council",
-    "date": "2026-09-28",
-    "posted": "2026-09-18T07:42:00-04:00",
-    "docId": 2919,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09282026-2919",
-    "minutes": null
-  },
-  {
     "title": "Beverly Retirement Board Meeting",
     "board": "Contributory Retirement Board",
     "date": "2026-09-24",
@@ -1095,15 +915,6 @@
     "posted": "2026-09-21T12:01:00-04:00",
     "docId": 2922,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09242026-2922",
-    "minutes": null
-  },
-  {
-    "title": "Budget Managment Analyst Preliminary Screening Commitee Meeting",
-    "board": "City Council",
-    "date": "2026-09-24",
-    "posted": "2026-09-18T07:33:00-04:00",
-    "docId": 2915,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09242026-2915",
     "minutes": null
   },
   {
@@ -1170,15 +981,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_09222026-2913"
   },
   {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-09-21",
-    "posted": "2026-09-17T18:03:00-04:00",
-    "docId": 2914,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09212026-2914",
-    "minutes": null
-  },
-  {
     "title": "Human Rights Committee Meeting",
     "board": "Human Rights Committee",
     "date": "2026-09-17",
@@ -1186,15 +988,6 @@
     "docId": 2907,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09172026-2907",
     "minutes": null
-  },
-  {
-    "title": "Beverly City Council Budget/Management Analyst Preliminary Screening Committee Meeting",
-    "board": "City Council",
-    "date": "2026-09-16",
-    "posted": "2026-09-14T10:52:00-04:00",
-    "docId": 2906,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09162026-2906",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_09162026-2906"
   },
   {
     "title": "Historic Districts Commission Meeting",
@@ -1287,15 +1080,6 @@
     "minutes": null
   },
   {
-    "title": "City Council Budget/Management Analyst PreliminaryScreening Committee",
-    "board": "City Council",
-    "date": "2026-09-14",
-    "posted": "2026-09-09T15:33:00-04:00",
-    "docId": 2893,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09142026-2893",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_09142026-2893"
-  },
-  {
     "title": "Beverly Regional Airport Subcommittee on Goverance and Internal Policy Meeting",
     "board": "Airport Commission",
     "date": "2026-09-14",
@@ -1356,15 +1140,6 @@
     "posted": "2026-09-02T15:06:00-04:00",
     "docId": 2886,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09082026-2886",
-    "minutes": null
-  },
-  {
-    "title": "Revised Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-09-08",
-    "posted": "",
-    "docId": 2890,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09082026-2890",
     "minutes": null
   },
   {
@@ -1845,15 +1620,6 @@
     "minutes": null
   },
   {
-    "title": "Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-06-25",
-    "posted": "2026-06-22T14:40:00-04:00",
-    "docId": 2823,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06252026-2823",
-    "minutes": null
-  },
-  {
     "title": "Veterans Advisory Council Meeting",
     "board": "Veterans Advisory Committee",
     "date": "2026-06-25",
@@ -1935,30 +1701,12 @@
     "minutes": null
   },
   {
-    "title": "Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-06-23",
-    "posted": "",
-    "docId": 2775,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06232026-2775",
-    "minutes": null
-  },
-  {
     "title": "Stormwater Committee Meeting",
     "board": "Stormwater Management Advisory Committee",
     "date": "2026-06-22",
     "posted": "2026-06-15T18:36:00-04:00",
     "docId": 2801,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06222026-2801",
-    "minutes": null
-  },
-  {
-    "title": "Revised Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-06-22",
-    "posted": "",
-    "docId": 2774,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06222026-2774",
     "minutes": null
   },
   {
@@ -1998,33 +1746,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_06172026-2798"
   },
   {
-    "title": "Finance & Property/Committee of the Whole Budget Meeting",
-    "board": "City Council",
-    "date": "2026-06-17",
-    "posted": "",
-    "docId": 2772,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06172026-2772",
-    "minutes": null
-  },
-  {
-    "title": "Finance and Property Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-06-16",
-    "posted": "2026-06-11T18:53:00-04:00",
-    "docId": 2797,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06162026-2797",
-    "minutes": null
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-06-15",
-    "posted": "2026-06-11T12:51:00-04:00",
-    "docId": 2796,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06152026-2796",
-    "minutes": null
-  },
-  {
     "title": "Special Meeting - Beverly License Board",
     "board": "Licensing Board",
     "date": "2026-06-12",
@@ -2040,15 +1761,6 @@
     "posted": "2026-06-08T16:30:00-04:00",
     "docId": 2794,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06112026-2794",
-    "minutes": null
-  },
-  {
-    "title": "Finance & Property/Committee of the Whole Budget Meeting",
-    "board": "City Council",
-    "date": "2026-06-11",
-    "posted": "2026-05-27T14:02:00-04:00",
-    "docId": 2770,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06112026-2770",
     "minutes": null
   },
   {
@@ -2115,15 +1827,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_06092026-2785"
   },
   {
-    "title": "Finance & Property/Committee of the Whole Budget Meeting",
-    "board": "City Council",
-    "date": "2026-06-09",
-    "posted": "2026-05-27T14:02:00-04:00",
-    "docId": 2771,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06092026-2771",
-    "minutes": null
-  },
-  {
     "title": "Mission Statement Subcommittee of the Beverly Regional Airport Meeting",
     "board": "Airport Commission",
     "date": "2026-06-08",
@@ -2139,15 +1842,6 @@
     "posted": "2026-06-04T09:21:00-04:00",
     "docId": 2783,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06082026-2783",
-    "minutes": null
-  },
-  {
-    "title": "CANCELLED - Public Services/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-06-08",
-    "posted": "",
-    "docId": 2787,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06082026-2787",
     "minutes": null
   },
   {
@@ -2187,30 +1881,12 @@
     "minutes": null
   },
   {
-    "title": "Finance & Property/Committee of the Whole Budget Meeting",
-    "board": "City Council",
-    "date": "2026-06-04",
-    "posted": "2026-05-27T14:00:00-04:00",
-    "docId": 2769,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06042026-2769",
-    "minutes": null
-  },
-  {
     "title": "Beverly Police Department Public Hearing",
     "board": "Beverly Police Department - Animal Hearings",
     "date": "2026-06-04",
     "posted": "2026-05-11T11:02:00-04:00",
     "docId": 2748,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06042026-2748",
-    "minutes": null
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-06-01",
-    "posted": "2026-05-28T15:43:00-04:00",
-    "docId": 2778,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06012026-2778",
     "minutes": null
   },
   {
@@ -2295,24 +1971,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05262026-2762"
   },
   {
-    "title": "Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-05-26",
-    "posted": "2026-05-19T10:06:00-04:00",
-    "docId": 2760,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05262026-2760",
-    "minutes": null
-  },
-  {
-    "title": "Legal Affairs / Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-05-26",
-    "posted": "2026-05-19T09:44:00-04:00",
-    "docId": 2759,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05262026-2759",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05262026-2759"
-  },
-  {
     "title": "Clean Energy Advisory Committee Meeting",
     "board": "Clean Energy Advisory Committee",
     "date": "2026-05-26",
@@ -2365,15 +2023,6 @@
     "docId": 2752,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05192026-2752",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05192026-2752"
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-05-18",
-    "posted": "2026-05-14T15:51:00-04:00",
-    "docId": 2754,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05182026-2754",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05182026-2754"
   },
   {
     "title": "Bicycle and Pedestrian Advisory Committee Meeting",
@@ -2430,15 +2079,6 @@
     "minutes": null
   },
   {
-    "title": "Public Services/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-05-07",
-    "posted": "2026-05-04T14:05:00-04:00",
-    "docId": 2738,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05072026-2738",
-    "minutes": null
-  },
-  {
     "title": "Salem and Beverly Water Supply Board Meeting",
     "board": "Salem and Beverly Water Supply Board",
     "date": "2026-05-07",
@@ -2475,15 +2115,6 @@
     "minutes": null
   },
   {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-05-04",
-    "posted": "2026-04-30T15:19:00-04:00",
-    "docId": 2734,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_05042026-2734",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_05042026-2734"
-  },
-  {
     "title": "Beverly Housing Authority Meeting",
     "board": "Beverly Housing Authority",
     "date": "2026-04-30",
@@ -2518,15 +2149,6 @@
     "docId": 2729,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04302026-2729",
     "minutes": null
-  },
-  {
-    "title": "Special City Council Meeting",
-    "board": "City Council",
-    "date": "2026-04-29",
-    "posted": "2026-04-27T16:07:00-04:00",
-    "docId": 2728,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04292026-2728",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04292026-2728"
   },
   {
     "title": "Historic Districts Commission Meeting",
@@ -2599,24 +2221,6 @@
     "docId": 2711,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04222026-2711",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04222026-2711"
-  },
-  {
-    "title": "Joint Meeting Legal Affairs/Public Services/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-04-21",
-    "posted": "2026-04-16T15:46:00-04:00",
-    "docId": 2720,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04212026-2720",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04212026-2720"
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-04-21",
-    "posted": "2026-04-16T15:42:00-04:00",
-    "docId": 2719,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04212026-2719",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04212026-2719"
   },
   {
     "title": "South Essex Sewerage Board Meeting",
@@ -2727,15 +2331,6 @@
     "minutes": null
   },
   {
-    "title": "Public Services/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-04-08",
-    "posted": "2026-03-25T16:18:00-04:00",
-    "docId": 2688,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04082026-2688",
-    "minutes": null
-  },
-  {
     "title": "Planning Board Meeting",
     "board": "Planning Board",
     "date": "2026-04-07",
@@ -2761,42 +2356,6 @@
     "docId": 2697,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04072026-2697",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04072026-2697"
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-04-06",
-    "posted": "2026-04-02T14:49:00-04:00",
-    "docId": 2701,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04062026-2701",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04062026-2701"
-  },
-  {
-    "title": "Legal Affairs / Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-04-06",
-    "posted": "2026-03-31T10:13:00-04:00",
-    "docId": 2692,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04062026-2692",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04062026-2692"
-  },
-  {
-    "title": "Finance & Property Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-04-06",
-    "posted": "2026-03-19T16:07:00-04:00",
-    "docId": 2678,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04062026-2678",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04062026-2678"
-  },
-  {
-    "title": "Public Services/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-04-06",
-    "posted": "2026-03-17T15:23:00-04:00",
-    "docId": 2676,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04062026-2676",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04062026-2676"
   },
   {
     "title": "Beverly Waste Reduction Committee",
@@ -2842,15 +2401,6 @@
     "docId": 2689,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04022026-2689",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_04022026-2689"
-  },
-  {
-    "title": "CANCELLED - Legal Affairs / Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-03-30",
-    "posted": "",
-    "docId": 2686,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03302026-2686",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03302026-2686"
   },
   {
     "title": "Beverly Retirement Board Meeting",
@@ -2943,15 +2493,6 @@
     "minutes": null
   },
   {
-    "title": "Joint Meeting of the Beverly City Council and Beverly School Committee Meeting",
-    "board": "City Council",
-    "date": "2026-03-18",
-    "posted": "2026-03-16T17:31:00-04:00",
-    "docId": 2675,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03182026-2675",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03182026-2675"
-  },
-  {
     "title": "Clean Energy Advisory Committee Meeting",
     "board": "Clean Energy Advisory Committee",
     "date": "2026-03-18",
@@ -2997,15 +2538,6 @@
     "minutes": null
   },
   {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-03-16",
-    "posted": "2026-03-12T17:44:00-04:00",
-    "docId": 2670,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03162026-2670",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03162026-2670"
-  },
-  {
     "title": "Salem and Beverly Water Supply Board Meeting",
     "board": "Salem and Beverly Water Supply Board",
     "date": "2026-03-16",
@@ -3013,15 +2545,6 @@
     "docId": 2662,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03162026-2662",
     "minutes": null
-  },
-  {
-    "title": "Public Services/Committee of the Whole Committee Meeting",
-    "board": "City Council",
-    "date": "2026-03-16",
-    "posted": "2026-03-03T14:43:00-05:00",
-    "docId": 2654,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03162026-2654",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03162026-2654"
   },
   {
     "title": "Historic Districts Commission Meeting",
@@ -3150,24 +2673,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03032026-2645"
   },
   {
-    "title": "Legal Affairs/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-03-02",
-    "posted": "2026-02-18T13:12:00-05:00",
-    "docId": 2636,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03022026-2636",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03022026-2636"
-  },
-  {
-    "title": "Revised Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-03-02",
-    "posted": "",
-    "docId": 2646,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_03022026-2646",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_03022026-2646"
-  },
-  {
     "title": "Beverly Retirement Board Meeting",
     "board": "Contributory Retirement Board",
     "date": "2026-02-26",
@@ -3258,15 +2763,6 @@
     "minutes": null
   },
   {
-    "title": "CANCELLED - Public Services Committee/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-02-23",
-    "posted": "",
-    "docId": 2640,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02232026-2640",
-    "minutes": null
-  },
-  {
     "title": "Beverly Housing Authority Meeting",
     "board": "Beverly Housing Authority",
     "date": "2026-02-19",
@@ -3301,15 +2797,6 @@
     "docId": 2629,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02182026-2629",
     "minutes": null
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-02-17",
-    "posted": "2026-02-12T12:58:00-05:00",
-    "docId": 2632,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02172026-2632",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_02172026-2632"
   },
   {
     "title": "Human Rights Committee Meeting",
@@ -3373,15 +2860,6 @@
     "docId": 2619,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02092026-2619",
     "minutes": null
-  },
-  {
-    "title": "Public Services/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-02-09",
-    "posted": "2026-02-03T14:15:00-05:00",
-    "docId": 2618,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02092026-2618",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_02092026-2618"
   },
   {
     "title": "Waste Reduction Committee Meeting",
@@ -3454,24 +2932,6 @@
     "docId": 2614,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02032026-2614",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_02032026-2614"
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-02-02",
-    "posted": "2026-01-29T12:02:00-05:00",
-    "docId": 2612,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02022026-2612",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_02022026-2612"
-  },
-  {
-    "title": "Public Services/Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2026-02-02",
-    "posted": "2026-01-29T09:18:00-05:00",
-    "docId": 2610,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02022026-2610",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_02022026-2610"
   },
   {
     "title": "Beverly Retirement Board Meeting",
@@ -3571,15 +3031,6 @@
     "docId": 2580,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01212026-2580",
     "minutes": null
-  },
-  {
-    "title": "Regular City Council Meeting",
-    "board": "City Council",
-    "date": "2026-01-20",
-    "posted": "2026-01-15T13:33:00-05:00",
-    "docId": 2598,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01202026-2598",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_01202026-2598"
   },
   {
     "title": "N - 192 Replacement Project Citizens Advisory Committee Meeting",
@@ -3724,15 +3175,6 @@
     "docId": 2575,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01072026-2575",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_01072026-2575"
-  },
-  {
-    "title": "Regular City Council Meeting and Inauguration",
-    "board": "City Council",
-    "date": "2026-01-05",
-    "posted": "2025-12-30T14:28:00-05:00",
-    "docId": 2578,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052026-2578",
-    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_01052026-2578"
   },
   {
     "title": "David S Lynch Public Park Trustees Meeting",
