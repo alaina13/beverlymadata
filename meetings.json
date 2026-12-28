@@ -36,21 +36,21 @@
     "minutes": null
   },
   {
-    "title": "Legal Affairs / Committee of the Whole Meeting",
-    "board": "City Council",
-    "date": "2027-01-04",
-    "posted": "2026-12-23T13:28:00-05:00",
-    "docId": 3056,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3056",
-    "minutes": null
-  },
-  {
     "title": "Public Services / Committee of the Whole Meeting",
     "board": "City Council",
     "date": "2027-01-04",
     "posted": "2026-12-23T13:27:00-05:00",
     "docId": 3055,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3055",
+    "minutes": null
+  },
+  {
+    "title": "Legal Affairs / Committee of the Whole Meeting - CANCELLED",
+    "board": "City Council",
+    "date": "2027-01-04",
+    "posted": "",
+    "docId": 3056,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3056",
     "minutes": null
   },
   {
