@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tax_rates": {
-    "fiscal_year": 2026,
-    "residential": 10.81,
-    "commercial": 20.98
+    "fiscal_year": 2027,
+    "residential": 10.79,
+    "commercial": 20.92
   },
   "school_enrollment": {
     "school_year": "2025\u201326",
