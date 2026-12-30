@@ -1,16 +1,5 @@
 [
   {
-    "title": "Conservation Commission Meeting",
-    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3608",
-    "pubDate": "2026-12-23T09:57:20-05:00",
-    "eventDate": "December 29, 2026",
-    "eventTime": "06:30 PM",
-    "location": "Beverly, MA 01915",
-    "board": "Conservation Commission",
-    "sortDate": "2026-12-29T00:00:00+00:00",
-    "agendaDocId": 3054
-  },
-  {
     "title": "Legal Affairs / Committee of the Whole Meeting - CANCELLED",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4050",
     "pubDate": "2026-12-28T15:35:17-05:00",
@@ -35,13 +24,13 @@
   {
     "title": "Regular City Council Meeting",
     "link": "https://www.beverlyma.gov/Calendar.aspx?EID=3856",
-    "pubDate": "2026-09-04T15:43:31-05:00",
+    "pubDate": "2026-12-29T16:23:10-05:00",
     "eventDate": "January 4, 2027",
     "eventTime": "07:00 PM",
     "location": "Beverly, MA 01915",
     "board": "City Council",
     "sortDate": "2027-01-04T00:00:00+00:00",
-    "agendaDocId": null
+    "agendaDocId": 3058
   },
   {
     "title": "Parking & Traffic Commission Meeting",
@@ -75,5 +64,16 @@
     "board": "Other",
     "sortDate": "2027-01-06T00:00:00+00:00",
     "agendaDocId": 3057
+  },
+  {
+    "title": "Beverly License Board Meeting - January 7, 2027",
+    "link": "https://www.beverlyma.gov/Calendar.aspx?EID=4053",
+    "pubDate": "2026-12-30T10:02:56-05:00",
+    "eventDate": "January 7, 2027",
+    "eventTime": "06:30 PM",
+    "location": "Beverly, MA 01915",
+    "board": "Other",
+    "sortDate": "2027-01-07T00:00:00+00:00",
+    "agendaDocId": 3059
   }
 ]

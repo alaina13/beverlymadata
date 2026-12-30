@@ -1,5 +1,14 @@
 [
   {
+    "title": "Beverly License Board",
+    "board": "Licensing Board",
+    "date": "2027-01-07",
+    "posted": "2026-12-30T10:01:00-05:00",
+    "docId": 3059,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01072027-3059",
+    "minutes": null
+  },
+  {
     "title": "Community Preservation Committee Regular Meeting",
     "board": "Community Preservation Committee",
     "date": "2027-01-06",
@@ -33,6 +42,15 @@
     "posted": "2026-12-21T15:45:00-05:00",
     "docId": 3051,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052027-3051",
+    "minutes": null
+  },
+  {
+    "title": "Regular City Council Meeting",
+    "board": "City Council",
+    "date": "2027-01-04",
+    "posted": "2026-12-29T14:45:00-05:00",
+    "docId": 3058,
+    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3058",
     "minutes": null
   },
   {
@@ -213,7 +231,7 @@
     "posted": "2026-12-03T14:39:00-05:00",
     "docId": 3031,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3031",
-    "minutes": null
+    "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_12082026-3031"
   },
   {
     "title": "Council on Aging Board of Directors Meeting",
@@ -240,15 +258,6 @@
     "posted": "2026-12-01T08:37:00-05:00",
     "docId": 3022,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12032026-3022",
-    "minutes": null
-  },
-  {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-12-03",
-    "posted": "2026-11-30T11:54:00-05:00",
-    "docId": 3021,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12032026-3021",
     "minutes": null
   },
   {
@@ -501,15 +510,6 @@
     "posted": "2026-11-04T14:26:00-05:00",
     "docId": 2986,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11092026-2986",
-    "minutes": null
-  },
-  {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-11-05",
-    "posted": "2026-10-30T10:39:00-04:00",
-    "docId": 2981,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_11052026-2981",
     "minutes": null
   },
   {
@@ -846,24 +846,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_10062026-2935"
   },
   {
-    "title": "Beverly License Board Meeting",
-    "board": "Licensing Board",
-    "date": "2026-10-01",
-    "posted": "2026-09-24T13:31:00-04:00",
-    "docId": 2931,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10012026-2931",
-    "minutes": null
-  },
-  {
-    "title": "Beverly License Board Meeting",
-    "board": "Licensing Board",
-    "date": "2026-10-01",
-    "posted": "2026-09-24T13:28:00-04:00",
-    "docId": 2930,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_10012026-2930",
-    "minutes": null
-  },
-  {
     "title": "Open Space and Recreation Committee Special Meeting",
     "board": "Open Space & Recreation Committee",
     "date": "2026-09-30",
@@ -1161,15 +1143,6 @@
     "minutes": null
   },
   {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-09-03",
-    "posted": "2026-08-31T10:01:00-04:00",
-    "docId": 2883,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_09032026-2883",
-    "minutes": null
-  },
-  {
     "title": "Design Review Board Meeting",
     "board": "Design Review Board",
     "date": "2026-09-03",
@@ -1348,15 +1321,6 @@
     "docId": 2859,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_08062026-2859",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_08062026-2859"
-  },
-  {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-08-06",
-    "posted": "2026-07-31T08:51:00-04:00",
-    "docId": 2856,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_08062026-2856",
-    "minutes": null
   },
   {
     "title": "South Essex Sewerage District Meeting",
@@ -1557,15 +1521,6 @@
     "minutes": null
   },
   {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-07-02",
-    "posted": "2026-06-29T15:32:00-04:00",
-    "docId": 2828,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_07022026-2828",
-    "minutes": null
-  },
-  {
     "title": "Waste Reduction Committee Meeting",
     "board": "Beverly Waste Reduction Committee",
     "date": "2026-07-02",
@@ -1746,15 +1701,6 @@
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_06172026-2798"
   },
   {
-    "title": "Special Meeting - Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-06-12",
-    "posted": "2026-06-10T14:14:00-04:00",
-    "docId": 2795,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06122026-2795",
-    "minutes": null
-  },
-  {
     "title": "Northeast Massachusetts Mosquito Control and Wetlands Management District Meeting",
     "board": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District",
     "date": "2026-06-11",
@@ -1861,15 +1807,6 @@
     "docId": 2781,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06042026-2781",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_06042026-2781"
-  },
-  {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-06-04",
-    "posted": "2026-06-01T13:32:00-04:00",
-    "docId": 2780,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_06042026-2780",
-    "minutes": null
   },
   {
     "title": "Parks and Recreation Commission Meeting",
@@ -2142,15 +2079,6 @@
     "minutes": null
   },
   {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-04-30",
-    "posted": "2026-04-27T16:37:00-04:00",
-    "docId": 2729,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04302026-2729",
-    "minutes": null
-  },
-  {
     "title": "Historic Districts Commission Meeting",
     "board": "Historic District Commission",
     "date": "2026-04-29",
@@ -2373,15 +2301,6 @@
     "posted": "2026-03-31T15:02:00-04:00",
     "docId": 2693,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04022026-2693",
-    "minutes": null
-  },
-  {
-    "title": "Beverly License Board Meeting",
-    "board": "Licensing Board",
-    "date": "2026-04-02",
-    "posted": "2026-03-30T14:09:00-04:00",
-    "docId": 2691,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_04022026-2691",
     "minutes": null
   },
   {
@@ -2907,15 +2826,6 @@
     "minutes": null
   },
   {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-02-05",
-    "posted": "2026-01-29T11:45:00-05:00",
-    "docId": 2611,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_02052026-2611",
-    "minutes": null
-  },
-  {
     "title": "Special Committee on Rental Policies",
     "board": "Special Committee on Rental Policies",
     "date": "2026-02-05",
@@ -3130,15 +3040,6 @@
     "docId": 2584,
     "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01082026-2584",
     "minutes": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Minutes/_01082026-2584"
-  },
-  {
-    "title": "Beverly License Board",
-    "board": "Licensing Board",
-    "date": "2026-01-08",
-    "posted": "2026-01-02T11:29:00-05:00",
-    "docId": 2582,
-    "agenda": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01082026-2582",
-    "minutes": null
   },
   {
     "title": "Parks and Recreation Commission Meeting",
