@@ -4855,31 +4855,31 @@
     "title": "Human Rights Committee Meeting - CANCELLED",
     "board": "Human Rights Committee",
     "date": "2026-12-10",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3033",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLw9Y9z6eiuMCALwoy, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBh58ywn2ECKjvG2K6P, path: /v1/messages, type: invalid_request_error)"
   },
   "3030": {
     "title": "Commission on Disabilities Meeting",
     "board": "Commission on Disabilities",
     "date": "2026-12-10",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 3,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3030",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLuqu7Qa16pR3zpeVr, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBh2jsRGeTibVXM5ULy, path: /v1/messages, type: invalid_request_error)"
   },
   "3028": {
     "title": "Beverly Airport Subcommittee on Governance and Internal Policy Meeting",
     "board": "Airport Commission",
     "date": "2026-12-09",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12092026-3028",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLzukhLHVQU8WiJTRB, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBhAuFbX5Bux4KKzMsM, path: /v1/messages, type: invalid_request_error)"
   },
   "3032": {
     "title": "Public Services Committee/Committee of the Whole Meeting",
@@ -4895,11 +4895,11 @@
     "title": "Conservation Commission Meeting",
     "board": "Conservation Commission",
     "date": "2026-12-08",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 3,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12082026-3031",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGM2j9PK5BCdEAi9JMU, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBhDivCCMxhzg1iLRrS, path: /v1/messages, type: invalid_request_error)"
   },
   "3029": {
     "title": "Regular Ciity Council Meeting",
@@ -4925,121 +4925,121 @@
     "title": "Northeast Massachusetts Mosquito Control and Wetlands Management District Meeting",
     "board": "Northeast Massachusetts Mosquito Control (NEMMC) and Wetlands Management District",
     "date": "2026-12-10",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 2,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12102026-3034",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLstpnhLZakxCkTCBW, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgyjYeCBnQqdUY8nWM, path: /v1/messages, type: invalid_request_error)"
   },
   "3035": {
     "title": "Historic Districts Commission",
     "board": "Historic District Commission",
     "date": "2026-12-09",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 2,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12092026-3035",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLxokHws1ggsK7mS9X, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBh7jWLdxLfP3fiw6eE, path: /v1/messages, type: invalid_request_error)"
   },
   "3037": {
     "title": "Clean Energy Advisory Committee Meeting",
     "board": "Clean Energy Advisory Committee",
     "date": "2026-12-16",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12162026-3037",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLfkpjMjDGERwhsuQv, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgg4RAeqYJ94BvxXhq, path: /v1/messages, type: invalid_request_error)"
   },
   "3038": {
     "title": "Beverly Airport Commission Meeting",
     "board": "Airport Commission",
     "date": "2026-12-14",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 2,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12142026-3038",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLr7RMtXjN4yBed2be, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgw2KvxSgNUknKE7oP, path: /v1/messages, type: invalid_request_error)"
   },
   "3041": {
     "title": "Board of Trustees Beverly Library Meeting",
     "board": "Board of Library Trustees",
     "date": "2026-12-15",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 2,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3041",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLjsNkNxDc9X4F6vHT, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgn4pJTtqZYv5omgGL, path: /v1/messages, type: invalid_request_error)"
   },
   "3040": {
     "title": "Salem and Beverly Water Supply Board Meeting",
     "board": "Salem and Beverly Water Supply Board",
     "date": "2026-12-15",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3040",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLmzsN8Q82UhTQLnoG, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgq59NwXjX8rtNn4AM, path: /v1/messages, type: invalid_request_error)"
   },
   "3039": {
     "title": "Planning Board Meeting",
     "board": "Planning Board",
     "date": "2026-12-15",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 3,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3039",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLp3eY1MCA3XGTQocT, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgtFtcKh2utyJsw4uh, path: /v1/messages, type: invalid_request_error)"
   },
   "3043": {
     "title": "South Essex Sewerage Board Meeting",
     "board": "South Essex Sewerage Board",
     "date": "2026-12-16",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 2,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12162026-3043",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLdRBk421MqKQGE6Bo, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgd9HzMXiS1UVLBaC8, path: /v1/messages, type: invalid_request_error)"
   },
   "3042": {
     "title": "Board of Health Meeting",
     "board": "Board of Health",
     "date": "2026-12-15",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12152026-3042",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLi4ydUggMgGYiSSv7, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgj5z3rcuiUCN6FfTj, path: /v1/messages, type: invalid_request_error)"
   },
   "3044": {
     "title": "Veterans Advisory Council Meeting",
     "board": "Veterans Advisory Committee",
     "date": "2026-12-17",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 4,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3044",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLbe2aXD2i6vUTuYLx, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgaBSwJzjVrcFSY91u, path: /v1/messages, type: invalid_request_error)"
   },
   "3046": {
     "title": "Beverly Housing Authority Meeting",
     "board": "Beverly Housing Authority",
     "date": "2026-12-17",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3046",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLXFMR1CgM2YvQaeVW, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgU2NEWZc13GTCCwHo, path: /v1/messages, type: invalid_request_error)"
   },
   "3045": {
     "title": "Beverly Retirement Board Meeting",
     "board": "Contributory Retirement Board",
     "date": "2026-12-17",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 2,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12172026-3045",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLZazzXHcNj4kehfBP, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgWzxQzfmvLeccNWgP, path: /v1/messages, type: invalid_request_error)"
   },
   "3047": {
     "title": "Legal Affairs / Committee of the Whole Meeting",
@@ -5075,90 +5075,90 @@
     "title": "Parking and Traffic Commission Meeting",
     "board": "Parking & Traffic Commission",
     "date": "2027-01-05",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 2,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052027-3051",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLHGUrtktuB38e6tBp, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBg9HVd6Ef7dZByhgaK, path: /v1/messages, type: invalid_request_error)"
   },
   "3053": {
     "title": "Community Preservation Committee Regular Meeting",
     "board": "Community Preservation Committee",
     "date": "2027-01-05",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052027-3053",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLDdTKLMDSrohGhkAB, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBg4TXgCNXBTVksLqhB, path: /v1/messages, type: invalid_request_error)"
   },
   "3052": {
     "title": "Community Preservation Committee Regular Meeting",
     "board": "Community Preservation Committee",
     "date": "2027-01-05",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01052027-3052",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLFDhDsBbFMowfK4Lu, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBg6mBZ2yaBW4R52Yr7, path: /v1/messages, type: invalid_request_error)"
   },
   "3054": {
     "title": "Conservation Commission Meeting",
     "board": "Conservation Commission",
     "date": "2026-12-29",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 3,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_12292026-3054",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLVWBXn54cvSm3ih9z, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgR4mNx8uM5DtCfxXx, path: /v1/messages, type: invalid_request_error)"
   },
   "3057": {
     "title": "Community Preservation Committee Regular Meeting",
     "board": "Community Preservation Committee",
     "date": "2027-01-06",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01062027-3057",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLC2DF6nbYt8YhU8qZ, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBg1tVbFYcKFJnJfjZV, path: /v1/messages, type: invalid_request_error)"
   },
   "3056": {
     "title": "Legal Affairs / Committee of the Whole Meeting - CANCELLED",
     "board": "City Council",
     "date": "2027-01-04",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3056",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLTW8FcKkfWf4eq6rW, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgNYxa1btyhXt8WvbF, path: /v1/messages, type: invalid_request_error)"
   },
   "3055": {
     "title": "Public Services / Committee of the Whole Meeting",
     "board": "City Council",
     "date": "2027-01-04",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3055",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLQX3ShrTNPCjQ6r4t, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgK6M8a1Ejantkovsm, path: /v1/messages, type: invalid_request_error)"
   },
   "3059": {
     "title": "Beverly License Board",
     "board": "Licensing Board",
     "date": "2027-01-07",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 1,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01072027-3059",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLA5PLvE7J7WG3m44g, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBfyeJcUbSPdG3hH8NB, path: /v1/messages, type: invalid_request_error)"
   },
   "3058": {
     "title": "Regular City Council Meeting",
     "board": "City Council",
     "date": "2027-01-04",
-    "transcribed": "2026-12-31",
+    "transcribed": "2027-01-01",
     "model": "claude-haiku-4-5-20251001",
     "pages": 294,
     "pdf": "https://www.beverlyma.gov/AgendaCenter/ViewFile/Agenda/_01042027-3058",
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaGLNR3R2uKSimqwm8ST, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CicBgEQ4qMzXaMn47Rwnb, path: /v1/messages, type: invalid_request_error)"
   }
 }
